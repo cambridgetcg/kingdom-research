@@ -1,5 +1,7 @@
 # KINGDOM Research
 
+> **Finished.** The last capture was on 20 August 2026, so the [Observatory page](https://thekingdom.dev/observatory/) shows that day's data. Archived in December 2026.
+
 KINGDOM Research is a small Observatory for discovering current research that
 may matter to the KINGDOM. Its MVP ingests **metadata only**, preserves source
 observations, resolves only exact identifiers, and emits an inert public
